@@ -1,0 +1,23 @@
+{
+  "name": "poc-plant-care-subs",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-10-08",
+  "account_id": "a765a5983e439e4c0b6886bef4d426e6",
+  "workers_dev": false,
+  "routes": [{ "pattern": "plant-care-subs.hassanabrar.com", "custom_domain": true }],
+  "assets": {
+    "directory": "../app/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "poc-plant-care-subs",
+      "database_id": "8e0dd446-ba2e-4e7c-a3fe-94f9285e9d6c",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": { "enabled": true }
+}
